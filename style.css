@@ -64,3 +64,13 @@ body[dir="rtl"] .life-number{letter-spacing:.5px}
 body[dir="rtl"] .team-credit{direction:ltr}
 @media(max-width:900px){.life-card{padding:23px 20px}.life-card h3{font-size:23px}.team-members{gap:8px}.team-members span{font-size:10px}}
 @media(max-width:650px){.life-grid{grid-template-columns:1fr;gap:12px;margin-top:25px}.life-card{min-height:0;padding:23px 19px}.life-symbol{margin-bottom:14px}.life-card h3{font-size:24px}.life-card p{font-size:11px;line-height:2}.team-credit{padding:20px 0 3px}.team-heading{font-size:9px;margin-bottom:12px}.team-members{gap:8px}.team-members span{min-height:36px;padding:8px 11px;font-size:10px;letter-spacing:.8px}}
+
+
+/* Expanded knowledge section */
+.knowledge-section{border-top:1px solid rgba(201,166,107,.08);border-bottom:1px solid rgba(201,166,107,.08);background:linear-gradient(180deg,rgba(201,166,107,.025),transparent 45%)}
+.knowledge-grid{margin-top:38px}
+.knowledge-note{max-width:850px;margin:34px auto 0;padding:24px 30px;border-left:2px solid var(--gold);background:linear-gradient(100deg,rgba(201,166,107,.07),rgba(255,255,255,.012));color:#b9ad98;font-size:12px;line-height:2.1}
+.knowledge-note p{margin:0}
+.knowledge-note>span{display:block;margin-top:12px;color:var(--gold-light);font:500 15px/1.9 var(--arabic)}
+body[dir="rtl"] .knowledge-note{border-left:0;border-right:2px solid var(--gold)}
+@media(max-width:650px){.knowledge-note{padding:19px 18px;margin-top:24px}.knowledge-grid{margin-top:25px}}

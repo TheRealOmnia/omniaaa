@@ -1,9 +1,10 @@
-ECHOES OF KEMET — updated website
+ECHOES OF KEMET — single-index audio edition
 
-Open index.html in a browser, or upload every item inside this folder to the root of a GitHub Pages repository.
+The background soundtrack is embedded directly inside index.html as an audio data URL.
+No separate MP3 file is needed. Keep index.html, style.css, script.js, and all nine .webp images together in this folder.
 
-The site uses HTML, CSS, and JavaScript. Keep the assets folder beside index.html, style.css, and script.js.
+To publish with GitHub Pages, upload every file inside this kemet_site folder to the repository root.
+Do not upload only index.html, because the CSS, JavaScript, and image files remain separate.
 
-The supplied video visuals are not used. The audio tracks are trimmed by five seconds at the end of each clip, joined in the original upload order, and processed to reduce centered speech while preserving the ambient soundtrack as much as possible. The result is saved as assets/audio/kemet-ambient-mix.mp3.
-
-The background soundtrack attempts to autoplay and loops continuously. Some browsers block audible autoplay until the visitor interacts with the page once; the site retries on the first tap, click, key press, or return to the tab.
+The site attempts audible autoplay when opened and retries on the first visitor interaction.
+Some browsers block sound autoplay until a click, tap, or key press; this restriction is enforced by the browser.
